@@ -1,0 +1,27 @@
+# Ignore image dataset folders
+fashion_dataset/train/
+fashion_dataset/test/
+fashion_dataset/validation/
+
+# Ignore image database folder
+image_database/
+
+# Conda environment
+.conda/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
